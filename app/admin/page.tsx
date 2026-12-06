@@ -1,5 +1,4 @@
 import { isAdminAuthenticated } from "@/lib/admin-auth";
-export const dynamic = "force-dynamic";
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
 import AdminDashboardClient, { BasvuruKaydi } from "./AdminDashboardClient";
 
