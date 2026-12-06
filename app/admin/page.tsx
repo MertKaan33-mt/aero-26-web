@@ -1,8 +1,9 @@
+import { Suspense } from "react";
 import { isAdminAuthenticated } from "@/lib/admin-auth";
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
 import AdminDashboardClient, { BasvuruKaydi } from "./AdminDashboardClient";
 
-export default async function AdminPage() {
+async function AdminContent() {
   const authenticated = await isAdminAuthenticated();
 
   let basvurular: BasvuruKaydi[] = [];
@@ -21,5 +22,13 @@ export default async function AdminPage() {
       authenticated={authenticated}
       initialBasvurular={basvurular}
     />
+  );
+}
+
+export default function AdminPage() {
+  return (
+    <Suspense fallback={<div className="p-8">Yükleniyor...</div>}>
+      <AdminContent />
+    </Suspense>
   );
 }
