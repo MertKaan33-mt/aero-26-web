@@ -6,7 +6,7 @@ export default function Footer() {
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 md:flex-row">
         <div>
           <Link href="/" className="text-3xl font-black tracking-widest">
-            AERO <span className="text-orange-500">26</span>
+            AERO 
           </Link>
           <p className="mt-1 text-xs text-gray-500">
             Afyon Kocatepe Üniversitesi — 4+1 VTOL Otonom Arama-Kurtarma İHA Takımı

@@ -86,7 +86,7 @@ export default function AdminDashboardClient({
             AERO 26 YÖNETİM PANELİ
           </p>
           <h1 className="mt-2 text-3xl font-black">
-            ADMİN GİRİŞİ<span className="text-orange-500">.</span>
+            ADMİN GİRİŞİ
           </h1>
           <p className="mt-3 text-xs leading-6 text-gray-400">
             Ekip başvurularını görüntülemek ve yönetmek için yetkili hesabınla

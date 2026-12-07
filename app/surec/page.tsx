@@ -101,7 +101,7 @@ export default function SurecPage() {
           GELISTIRME PLANI VE TEST MERDIVENI
         </p>
         <h1 className="mt-4 text-4xl font-black md:text-6xl">
-          YARISMA VE SUREC<span className="text-orange-500">.</span>
+          YARISMA VE SUREC
         </h1>
         <p className="mt-6 max-w-3xl text-lg leading-8 text-gray-400">
           Yeni donem TEKNOFEST IHA yarismasi hazirlik surecimizi 5 asamali
@@ -134,7 +134,7 @@ export default function SurecPage() {
             DOGRULAMA SIRASI
           </p>
           <h2 className="mt-3 text-3xl font-black">
-            TEST MERDIVENI<span className="text-orange-500">.</span>
+            TEST MERDIVENI
           </h2>
           <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
             {testMerdiveni.map((adim, i) => (
@@ -156,7 +156,7 @@ export default function SurecPage() {
             BUTCE, SPONSORLUK IHTIYACI VE KARSILIKLAR
           </p>
           <h2 className="mt-3 text-3xl font-black md:text-4xl">
-            BUTCE VE SPONSORLUK<span className="text-orange-500">.</span>
+            BUTCE VE SPONSORLUK
           </h2>
           <p className="mt-4 max-w-3xl text-sm leading-7 text-gray-400">
             Toplam tahmini ihtiyac yaklasik 3.924 USD&apos;dir (guncel kurla TL

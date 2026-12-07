@@ -29,7 +29,7 @@ export default function Home() {
               <br />
               <span className="text-orange-500">OTONOM VTOL</span>
               <br />
-              ARAMA-KURTARMA.
+              ARAMA-KURTARMA
             </h1>
 
             <p className="mt-7 max-w-xl text-base leading-8 text-gray-400 sm:text-lg">
@@ -104,7 +104,7 @@ export default function Home() {
             KEŞFET
           </p>
           <h2 className="mb-12 text-3xl font-black md:text-5xl">
-            PROJE VE EKİP DETAYLARI<span className="text-orange-500">.</span>
+            PROJE VE EKİP DETAYLARI
           </h2>
 
           <div className="grid gap-6 md:grid-cols-3">

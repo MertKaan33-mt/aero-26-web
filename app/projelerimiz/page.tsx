@@ -130,7 +130,7 @@ export default function ProjelerimizPage() {
           4+1 VTOL OTONOM ARAMA-KURTARMA IHA&apos;SI
         </p>
         <h1 className="mt-4 text-4xl font-black md:text-6xl">
-          PROJELERIMIZ<span className="text-orange-500">.</span>
+          PROJELERIMIZ
         </h1>
         <p className="mt-6 max-w-3xl text-lg leading-8 text-gray-400">
           Afet ve deprem sonrasinda yollarin kapandigi ve pist bulunamadigi
@@ -179,7 +179,7 @@ export default function ProjelerimizPage() {
             SISTEM MIMARISI VE ALT BIRIMLER
           </p>
           <h2 className="mt-3 text-3xl font-black md:text-4xl">
-            ALT SISTEMLER<span className="text-orange-500">.</span>
+            ALT SISTEMLER
           </h2>
 
           <div className="mt-8 grid gap-8 lg:grid-cols-12">
@@ -238,7 +238,7 @@ export default function ProjelerimizPage() {
             TEKNOFEST IHA SERBEST GOREV KURGUSU
           </p>
           <h2 className="mt-3 text-3xl font-black md:text-4xl">
-            GOREV SENARYOSU<span className="text-orange-500">.</span>
+            GOREV SENARYOSU
           </h2>
           <p className="mt-4 max-w-3xl text-sm leading-7 text-gray-400">
             Senaryo, TEKNOFEST IHA Yarismalari serbest gorev kategorisinin
@@ -267,7 +267,7 @@ export default function ProjelerimizPage() {
             4.1 ANA OLCULER VE TASARIM DEGERLERI
           </p>
           <h2 className="mt-3 text-3xl font-black md:text-4xl">
-            TEKNIK TASARIM<span className="text-orange-500">.</span>
+            TEKNIK TASARIM
           </h2>
 
           <div className="mt-8 overflow-x-auto border border-white/10 bg-[#0B1424]">
@@ -335,7 +335,7 @@ export default function ProjelerimizPage() {
             TEMEL DONANIM KALEMLERI
           </p>
           <h2 className="mt-3 text-3xl font-black md:text-4xl">
-            MALZEME LISTESI<span className="text-orange-500">.</span>
+            MALZEME LISTESI
           </h2>
           <p className="mt-4 max-w-3xl text-sm leading-7 text-gray-400">
             Platformun ana alt sistemlerinde yer alan secili donanim ve yapi

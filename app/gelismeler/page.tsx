@@ -32,7 +32,7 @@ export default function GelismelerPage() {
           GÜNCEL DURUM & NOTLAR
         </p>
         <h1 className="mt-4 text-4xl font-black md:text-6xl">
-          GELİŞMELER<span className="text-orange-500">.</span>
+          GELİŞMELER
         </h1>
         <p className="mt-6 max-w-3xl text-lg leading-8 text-gray-400">
           AERO 26 İHA Takımı olarak kuruluş sürecindeki adımlarımızı, teknik

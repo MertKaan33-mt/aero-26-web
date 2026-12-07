@@ -47,7 +47,7 @@ export default function HakkimizdaPage() {
           AFYON KOCATEPE ÜNİVERSİTESİ • KURULUŞ: KASIM 2026
         </p>
         <h1 className="mt-4 text-4xl font-black md:text-6xl">
-          HAKKIMIZDA<span className="text-orange-500">.</span>
+          HAKKIMIZDA
         </h1>
         <p className="mt-6 max-w-3xl text-lg leading-8 text-gray-400">
           AERO 26, Kasım 2026&apos;da Afyon Kocatepe Üniversitesi (AKÜ)
@@ -90,7 +90,7 @@ export default function HakkimizdaPage() {
 
         {/* BİRİMLER VE EKİP ÜYELERİ */}
         <h2 className="mt-20 text-3xl font-black md:text-4xl">
-          EKİBİMİZ VE BİRİMLER<span className="text-orange-500">.</span>
+          EKİBİMİZ VE BİRİMLER
         </h2>
         <p className="mt-3 max-w-2xl text-sm leading-7 text-gray-400">
           Takımımız mekanik ve aerodinamik, otopilot ve uçuş dinamiği,

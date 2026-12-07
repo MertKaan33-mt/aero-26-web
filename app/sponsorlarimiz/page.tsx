@@ -45,7 +45,7 @@ export default function SponsorlarimizPage() {
           DESTEKCILERIMIZ VE IS BIRLIKLERI
         </p>
         <h1 className="mt-4 text-4xl font-black md:text-6xl">
-          SPONSORLARIMIZ<span className="text-orange-500">.</span>
+          SPONSORLARIMIZ
         </h1>
         <p className="mt-6 max-w-3xl text-lg leading-8 text-gray-400">
           4+1 VTOL arama-kurtarma IHA projemizin gelistirme, uretim ve test
@@ -59,7 +59,7 @@ export default function SponsorlarimizPage() {
             PROJEMIZE DESTEK VERENLER
           </p>
           <h2 className="mt-3 text-3xl font-black md:text-4xl">
-            SPONSOR OLANLAR<span className="text-orange-500">.</span>
+            SPONSOR OLANLAR
           </h2>
 
           <div className="mt-8 grid gap-6 md:grid-cols-3">
@@ -88,7 +88,7 @@ export default function SponsorlarimizPage() {
             BIZE KATKIN SUNUN
           </p>
           <h2 className="mt-3 text-3xl font-black md:text-4xl">
-            SPONSOR BASVURU FORMU<span className="text-orange-500">.</span>
+            SPONSOR BASVURU FORMU
           </h2>
           <p className="mt-4 max-w-3xl text-sm leading-7 text-gray-400">
             Takimimiza sponsor olmak isteyen kurum, marka veya bireyler

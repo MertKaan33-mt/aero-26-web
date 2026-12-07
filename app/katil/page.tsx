@@ -49,7 +49,7 @@ export default function KatilPage() {
           AERO 26 İHA TAKIMI • BAŞVURU & İLETİŞİM
         </p>
         <h1 className="mt-4 text-4xl font-black md:text-6xl">
-          BİZE KATIL<span className="text-orange-500">.</span>
+          BİZE KATIL
         </h1>
         <p className="mt-6 max-w-2xl text-lg leading-8 text-gray-400">
           Afyon Kocatepe Üniversitesi bünyesinde 4+1 VTOL arama-kurtarma
