@@ -34,7 +34,7 @@ export default function Navbar() {
           <div className="hidden items-center gap-2 sm:flex">
             {/* Instagram */}
             <a
-              href="https://instagram.com/aero26uav"
+            href="https://www.instagram.com/aero26uav__?gwpx=bThoYWR4azJka2x0"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="AERO 26 Instagram"
@@ -60,7 +60,7 @@ export default function Navbar() {
 
             {/* YouTube */}
             <a
-              href="https://youtube.com"
+              href="https://www.youtube.com/@AERO_26_UAV_TEAM"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="AERO 26 YouTube"
